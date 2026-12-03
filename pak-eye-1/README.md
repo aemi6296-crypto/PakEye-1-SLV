@@ -1,0 +1,133 @@
+<h1 align="center"><img src="assets/animations/hero-rocket.gif" width="100%" alt="Pak-Eye 1: From Earth to Orbit"></h1>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Type-Concept%20Study-0b3d91?style=for-the-badge" alt="Concept study">
+<img src="https://img.shields.io/badge/Orbit-550%20km%20SSO-1e90ff?style=for-the-badge" alt="550 km SSO">
+<img src="https://img.shields.io/badge/Payload-120%20kg-229664?style=for-the-badge" alt="120 kg payload">
+<img src="https://img.shields.io/badge/Vehicle-2%20Stage-ff8c1a?style=for-the-badge" alt="Two stage">
+</p>
+
+**Pak-Eye 1** is an educational concept study for placing a 120 kg Earth observation satellite into a 550 km Sun-synchronous orbit, to support flood and crop monitoring in Pakistan.
+
+> This is a student concept, not a flight-proven design. See the [design review](#design-review) for open issues.
+
+**Contents:** [Mission](#mission) · [Launch site](#site) · [Vehicle](#vehicle) · [Orbit](#orbit-calc) · [Trajectory](#trajectory) · [Mass](#mass) · [Gallery](#gallery) · [Design review](#design-review)
+<a id="mission"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-mission.svg" width="100%" alt="Mission Objective">
+
+- **Flood monitoring:** inundation, damage assessment and water extent across the Indus River basin
+- **Crop health:** NDVI analysis for agricultural planning and food security
+- **Goal:** reliable Earth observation data for disaster management and agriculture
+<a id="site"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-site.svg" width="100%" alt="Launch Site">
+
+| Item | Value |
+|---|---|
+| Site | Sonmiani, Balochistan, Pakistan |
+| Coordinates | 25.2°N, 66.7°E |
+| Range direction | Over the Arabian Sea |
+<a id="vehicle"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-vehicle.svg" width="100%" alt="Launch Vehicle">
+
+Values below follow the CAD concept diagram.
+
+| | Stage 1 | Stage 2 |
+|---|---|---|
+| Total mass | 7200 kg | 1500 kg |
+| Propellant | 6700 kg | 1300 kg |
+| Thrust | 35 kN | 5 kN |
+| Length | 5.0 m | 2.4 m |
+| Diameter | 1.2 m | 1.0 m |
+
+<p align="center"><img src="assets/images/cad-diagram.png" width="100%" alt="CAD concept diagram"></p>
+<a id="orbit-calc"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-orbit.svg" width="100%" alt="Orbital Mechanics">
+
+<p align="center"><img src="assets/animations/orbit.gif" width="85%" alt="Satellite looping in a Sun-synchronous orbit"></p>
+
+$$v=\sqrt{\frac{\mu}{r}}=7.59\ \text{km/s}\qquad T=2\pi\sqrt{\frac{r^3}{\mu}}=95.5\ \text{min}$$
+
+with μ = 398600 km³/s² and r = 6921 km. Script: [`matlab/orbital_mechanics.m`](matlab/orbital_mechanics.m)
+
+<p align="center"><img src="assets/animations/terminal.gif" width="85%" alt="Animated output of the orbital calculations"></p>
+<a id="trajectory"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-trajectory.svg" width="100%" alt="Trajectory">
+
+<p align="center"><img src="assets/animations/trajectory.gif" width="85%" alt="Animated illustrative ascent profile"></p>
+
+These curves are illustrative. They are not the output of a physics-based simulation.
+<a id="mass"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-mass.svg" width="100%" alt="Mass Budget">
+
+Poster budget:
+
+| Subsystem | Mass (kg) | Share |
+|---|---:|---:|
+| Stage 1 (solid) | 7200 | 76.4% |
+| Stage 2 (liquid) | 1500 | 15.9% |
+| Payload fairing | 120 | 1.3% |
+| Avionics and structure | 480 | 5.1% |
+| Payload (Pak-Eye 1) | 120 | 1.3% |
+| **Total** | **9420** | **100%** |
+<a id="gallery"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-gallery.svg" width="100%" alt="Gallery">
+
+<p align="center"><img src="assets/animations/showcase.gif" width="90%" alt="Looping slideshow of project images"></p>
+
+<details>
+<summary><b>Technical poster</b></summary>
+<br>
+
+<p align="center"><img src="assets/images/mission-poster.png" width="100%" alt="Technical poster"></p>
+
+</details>
+
+<details>
+<summary><b>Trajectory graph</b></summary>
+<br>
+
+<p align="center"><img src="assets/images/trajectory-simulation.png" width="100%" alt="Trajectory graph"></p>
+
+</details>
+
+<details>
+<summary><b>MATLAB mock-up (illustrative image, not a real run)</b></summary>
+<br>
+
+<p align="center"><img src="assets/images/matlab-mockup.png" width="100%" alt="MATLAB mock-up (illustrative image, not a real run)"></p>
+
+</details>
+
+<a id="design-review"></a>
+<p align="center"><img src="assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="assets/animations/banner-review.svg" width="100%" alt="Design Review">
+
+Open issues in version 1.0 of the concept:
+
+| Issue | Detail |
+|---|---|
+| Liftoff thrust | Poster states TWR 1.5, but 5000 kgf on 9420 kg gives 0.53. The CAD value of 35 kN on 8820 kg gives 0.40. Below 1.0 the vehicle cannot lift off. |
+| Delta-v | A rough ideal estimate from the CAD masses (assumed Isp 270 s and 320 s) gives about 8.9 km/s, below the 9.4 km/s budget. |
+| Total mass | Poster: 9420 kg. CAD: 8820 kg. |
+| Height | Poster: about 12.0 m. CAD: 8.7 m. |
+| Latitude benefit | A Sun-synchronous orbit is slightly retrograde (about 97.6°), so a near-equatorial site gives no advantage. |
+| Original images | The poster map and the MATLAB mock-up contain errors (the mock-up shows a 93.2 min period and invalid syntax). |
+
+## Author
+
+**Aiman Ali** · [GitHub @aemi6296-crypto](https://github.com/aemi6296-crypto) · [Instagram](https://instagram.com/raven.commit)
