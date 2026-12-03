@@ -128,6 +128,12 @@ Open issues in version 1.0 of the concept:
 | Latitude benefit | A Sun-synchronous orbit is slightly retrograde (about 97.6°), so a near-equatorial site gives no advantage. |
 | Original images | The poster map and the MATLAB mock-up contain errors (the mock-up shows a 93.2 min period and invalid syntax). |
 
-## Author
+## Contributors
 
-**Aiman Ali** · [GitHub @aemi6296-crypto](https://github.com/aemi6296-crypto) · [Instagram](https://instagram.com/raven.commit)
+<p align="center">
+  <img src="TriageDesk/contributors.svg" alt="Contributors: Aiman Ali and Syeda Imtisal Zainab Hashmi" width="100%" />
+  <br />
+  <a href="https://github.com/aemi6296-crypto">@aemi6296-crypto</a> &nbsp;|&nbsp; <a href="https://github.com/imtisal-zainab-hashmi">@imtisal-zainab-hashmi</a>
+</p>
+
+<div align="center">
