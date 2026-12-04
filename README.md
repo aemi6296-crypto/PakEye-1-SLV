@@ -5,13 +5,40 @@
 <img src="https://img.shields.io/badge/Orbit-550%20km%20SSO-1e90ff?style=for-the-badge" alt="550 km SSO">
 <img src="https://img.shields.io/badge/Payload-120%20kg-229664?style=for-the-badge" alt="120 kg payload">
 <img src="https://img.shields.io/badge/Vehicle-2%20Stage-ff8c1a?style=for-the-badge" alt="Two stage">
+<a href="https://pakeye-1-slv-simulat-ebrt.bolt.host/"><img src="https://img.shields.io/badge/Live-Simulation-22c55e?style=for-the-badge" alt="Live simulation"></a>
+<img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-dc2626?style=for-the-badge" alt="All rights reserved">
 </p>
 
-**Pak-Eye 1** is an educational concept study for placing a 120 kg Earth observation satellite into a 550 km Sun-synchronous orbit, to support flood and crop monitoring in Pakistan.
+<table>
+<tr>
+<td align="center" width="200"><img src="pakeye-update/pak-eye-1/assets/animations/logo.svg" width="150" alt="Pak-Eye 1 logo"></td>
+<td>
+<b>Pak-Eye 1</b> is an educational concept study for placing a 120 kg Earth observation satellite into a 550 km Sun-synchronous orbit, to support flood and crop monitoring in Pakistan.
+<br><br>
+<img src="pakeye-update/pak-eye-1/assets/animations/tech-badges.svg" alt="MATLAB, SLV, SSO, CAD, web simulation, GitHub">
+</td>
+</tr>
+</table>
+
+[PakEye 1 SLV Simulation](https://pakeye-1-slv-simulat-ebrt.bolt.host/)
 
 > This is a student concept, not a flight-proven design. See the [design review](#design-review) for open issues.
 
-**Contents:** [Mission](#mission) · [Launch site](#site) · [Vehicle](#vehicle) · [Orbit](#orbit-calc) · [Trajectory](#trajectory) · [Mass](#mass) · [Gallery](#gallery) · [Design review](#design-review)
+**Contents:** [Mission](#mission) · [Launch site](#site) · [Vehicle](#vehicle) · [Orbit](#orbit-calc) · [Trajectory](#trajectory) · [Mass](#mass) · [Gallery](#gallery) · [Design review](#design-review) · [Simulation](#simulation) · [Stack](#stack) · [Getting started](#start) · [Roadmap](#roadmap) · [License](#license)
+
+### At a glance
+
+| Parameter | Value |
+|---|---|
+| Payload | 120 kg Earth observation satellite (Pak-Eye 1) |
+| Target orbit | 550 km Sun-synchronous orbit (SSO) |
+| Launch site | Sonmiani, Balochistan, Pakistan (25.2°N, 66.7°E) |
+| Vehicle | Two-stage small launch vehicle |
+| Orbital velocity | 7.59 km/s |
+| Orbital period | 95.5 min |
+| Delta-v budget | 9.4 km/s |
+| Applications | Flood monitoring, crop health (NDVI), disaster management |
+
 <a id="mission"></a>
 <p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
 
@@ -20,6 +47,39 @@
 - **Flood monitoring:** inundation, damage assessment and water extent across the Indus River basin
 - **Crop health:** NDVI analysis for agricultural planning and food security
 - **Goal:** reliable Earth observation data for disaster management and agriculture
+
+<p align="center"><img src="pakeye-update/pak-eye-1/assets/animations/mission-flow.svg" width="100%" alt="Mission flow: launch site, liftoff, atmospheric ascent, stage separation, upper stage flight, orbital insertion"></p>
+
+<a id="simulation"></a>
+<p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="pakeye-update/pak-eye-1/assets/animations/banner-simulation.svg" width="100%" alt="Interactive Simulation">
+
+**Interactive presentation:** mission, vehicle, orbit, trajectory, flight, impact and posters.
+
+<p align="center"><img src="pakeye-update/pak-eye-1/assets/animations/simulation-demo.gif" width="90%" alt="Looping recording of the Pak-Eye 1 SLV interactive presentation"></p>
+
+<p align="center"><sub>Looping preview. <a href="pakeye-update/pak-eye-1/assets/video/simulation-demo.mp4">Full video (MP4)</a></sub></p>
+
+**Live flight simulation:** mission event log, altitude and velocity against time, with pause, reset and follow controls.
+
+<p align="center"><img src="pakeye-update/pak-eye-1/assets/animations/flight-simulation-demo.gif" width="90%" alt="Looping recording of the Pak-Eye 1 SLV live flight simulation"></p>
+
+<p align="center"><sub>Looping preview. <a href="pakeye-update/pak-eye-1/assets/video/flight-simulation-demo.mp4">Full video (MP4)</a></sub></p>
+
+[PakEye 1 SLV Simulation](https://pakeye-1-slv-simulat-ebrt.bolt.host/)
+
+| Section | What it shows |
+|---|---|
+| Mission | Objective, applications and launch site |
+| Vehicle | Two-stage configuration and stage data |
+| Orbit | Orbital velocity and period for 550 km SSO |
+| Trajectory | Altitude and velocity against time (gravity turn) |
+| Flight | Telemetry readout: time, altitude and velocity |
+| Impact | Flood and crop monitoring use cases |
+| Posters | Technical and conceptual posters |
+| Live flight | Liftoff, gravity turn and orbit insertion with a mission event log and live graphs |
+
 <a id="site"></a>
 <p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
 
@@ -30,6 +90,7 @@
 | Site | Sonmiani, Balochistan, Pakistan |
 | Coordinates | 25.2°N, 66.7°E |
 | Range direction | Over the Arabian Sea |
+
 <a id="vehicle"></a>
 <p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
 
@@ -128,6 +189,54 @@ Open issues in version 1.0 of the concept:
 | Latitude benefit | A Sun-synchronous orbit is slightly retrograde (about 97.6°), so a near-equatorial site gives no advantage. |
 | Original images | The poster map and the MATLAB mock-up contain errors (the mock-up shows a 93.2 min period and invalid syntax). |
 
+<a id="stack"></a>
+<p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="pakeye-update/pak-eye-1/assets/animations/banner-stack.svg" width="100%" alt="Technology Stack">
+
+| Category | Tool | Purpose |
+|---|---|---|
+| Analysis | MATLAB | Orbital velocity, period, delta-v and thrust-to-weight |
+| Simulation | Web application (Bolt.new) | Interactive mission and flight walkthrough |
+| Design | CAD (isometric) | Vehicle layout and dimensions |
+| Presentation | Posters | IST Space Week 2025 |
+| Media | Animated SVG and GIF | Banners, orbit, trajectory and simulation previews |
+| Hosting | Git and GitHub | Version control and documentation |
+
+<a id="start"></a>
+<p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="pakeye-update/pak-eye-1/assets/animations/banner-start.svg" width="100%" alt="Getting Started">
+
+```bash
+git clone https://github.com/aemi6296-crypto/PakEye-1-SLV.git
+cd PakEye-1-SLV
+```
+
+Run the orbital calculations in MATLAB:
+
+```matlab
+>> run('pak-eye-1/matlab/orbital_mechanics.m')
+```
+
+Or open the [live simulation](https://pakeye-1-slv-simulat-ebrt.bolt.host/) in a browser. No installation is needed.
+
+<a id="roadmap"></a>
+<p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="pakeye-update/pak-eye-1/assets/animations/banner-roadmap.svg" width="100%" alt="Roadmap">
+
+| Phase | Milestone | Status |
+|---|---|:---:|
+| 1 | Mission definition and launch site selection | Complete |
+| 2 | Mass budget and vehicle configuration | Complete |
+| 3 | Orbital mechanics (MATLAB) | Complete |
+| 4 | CAD model and interactive simulation | Complete |
+| 5 | Resolve design review issues (thrust, delta-v, mass) | Planned |
+| 6 | Physics-based trajectory simulation | Planned |
+| 7 | Aerodynamic and structural analysis | Planned |
+| 8 | Cost estimation | Planned |
+
 
 ## Contributors
 
@@ -136,3 +245,14 @@ Open issues in version 1.0 of the concept:
   <br>
   <a href="https://github.com/aemi6296-crypto">@aemi6296-crypto</a> &nbsp;|&nbsp; <a href="https://github.com/imtisal-zainab-hashmi">@imtisal-zainab-hashmi</a>
 </p>
+
+<a id="license"></a>
+<p align="center"><img src="pak-eye-1/assets/animations/divider.svg" width="100%" alt=""></p>
+
+## <img src="pakeye-update/pak-eye-1/assets/animations/banner-license.svg" width="100%" alt="License">
+
+Copyright (c) 2025-2026 Aiman Ali and Syeda Imtisal Zainab Hashmi. **All Rights Reserved.**
+
+This project may be viewed, but no part of it (code, images, CAD, posters, video) may be used, copied, modified or distributed without prior written permission. See [LICENSE](pakeye-update/LICENSE).
+
+<p align="center"><img src="pakeye-update/pak-eye-1/assets/animations/footer.svg" width="100%" alt="Pak-Eye 1 SLV, IST Space Week 2025"></p>
