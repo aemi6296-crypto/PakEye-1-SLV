@@ -63,9 +63,9 @@
 
 **Live flight simulation:** mission event log, altitude and velocity against time, with pause, reset and follow controls.
 
-<p align="center"><img src="pakeye-update/pak-eye-1/assets/animations/flight-simulation-demo.gif" width="90%" alt="Looping recording of the Pak-Eye 1 SLV live flight simulation"></p>
+<p align="center"><img src="pakeye-update/pakeye-upload2/pakeye-update/pak-eye-1/assets/animations/flight-simulation-demo.gif" width="90%" alt="Looping recording of the Pak-Eye 1 SLV live flight simulation"></p>
 
-<p align="center"><sub>Looping preview. <a href="pakeye-update/pak-eye-1/assets/video/flight-simulation-demo.mp4">Full video (MP4)</a></sub></p>
+<p align="center"><sub>Looping preview. <a href="pakeye-update/pakeye-upload2/pakeye-update/pak-eye-1/assets/video/flight-simulation-demo.mp4">Full video (MP4)</a></sub></p>
 
 [PakEye 1 SLV Simulation](https://pakeye-1-slv-simulat-ebrt.bolt.host/)
 
